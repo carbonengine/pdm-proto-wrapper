@@ -140,7 +140,6 @@ if(CMAKE_PROJECT_NAME STREQUAL PROJECT_NAME)
         install(
                 TARGETS platform_pdm_proto_wrapper
                 EXPORT platform_pdm_proto_wrapperTargets
-                CONFIGURATIONS Release
                 ARCHIVE DESTINATION lib/
                 LIBRARY DESTINATION lib/
         )
